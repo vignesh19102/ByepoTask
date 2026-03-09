@@ -1,0 +1,43 @@
+.loginContainer{
+  height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  background:linear-gradient(135deg,#4facfe,#00f2fe);
+}
+
+.loginBox{
+  width:400px;
+  background:white;
+  padding:40px;
+  border-radius:10px;
+  box-shadow:0 10px 30px rgba(0,0,0,0.2);
+}
+
+.loginTitle{
+  margin-bottom:20px;
+}
+
+.inputField{
+  width:100%;
+  padding:12px;
+  margin-bottom:15px;
+  border:1px solid #ddd;
+  border-radius:6px;
+}
+
+.loginButton{
+  width:100%;
+  padding:12px;
+  border:none;
+  background:#4facfe;
+  color:white;
+  font-size:16px;
+  border-radius:6px;
+  cursor:pointer;
+}
+
+.loginButton:hover{
+  background:#007bff;
+}
+
